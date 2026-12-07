@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:33:31Z",
+ "updated": "2026-12-07T03:30:28Z",
  "kinds": {
   "av": {
    "count": 2409,
@@ -14,12 +14,12 @@
    "bytes": 15038876
   },
   "cv": {
-   "count": 83539,
-   "fail": 0,
-   "deferred": 0,
-   "bytes": 671786932
+   "count": 83544,
+   "fail": 7,
+   "deferred": 4351,
+   "bytes": 671868346
   }
  },
- "elapsed_s": 157,
- "total_bytes": 693772416
+ "elapsed_s": 6,
+ "total_bytes": 693853830
 }
