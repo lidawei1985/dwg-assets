@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T08:14:57Z",
+ "updated": "2026-12-15T13:20:58Z",
  "kinds": {
   "av": {
-   "count": 2623,
+   "count": 2624,
    "fail": 59,
    "deferred": 0,
-   "bytes": 7570640
+   "bytes": 7572886
   },
   "kv": {
    "count": 299,
@@ -14,12 +14,12 @@
    "bytes": 16492892
   },
   "cv": {
-   "count": 83479,
-   "fail": 29,
-   "deferred": 4868,
-   "bytes": 671233370
+   "count": 83494,
+   "fail": 14,
+   "deferred": 4933,
+   "bytes": 671215986
   }
  },
- "elapsed_s": 78,
- "total_bytes": 695296902
+ "elapsed_s": 59,
+ "total_bytes": 695281764
 }
